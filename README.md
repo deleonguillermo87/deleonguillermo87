@@ -1,7 +1,7 @@
 <h1 align="center">👋🏻 Hi, I'm Guillermo</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=2500&color=00F7FF¢er=true&vCenter=true&width=550&lines=Full-Stack+%26+Backend+Developer;Industrial+Engineer;Data+%26+Cloud+Enthusiast" />
-</p>
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=2500&color=00F7FF¢er=true&vCenter=true&width=420&lines=Full-Stack+%26+Backend+Developer;Industrial+Engineer;Data+%26+Cloud+Enthusiast" />
+</p>>
 
 <p align="center">
   <a href="https://deleonguillermo87.github.io/" target="_blank">
