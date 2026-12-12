@@ -120,11 +120,13 @@ Tech: JavaScript
 <br>
 <p align="center">
   <a href="https://www.linkedin.com/in/guillermodeleonrojano" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" />
   </a>
+  <a href="https://deleonguillermo87.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio-0F172A?logo=googlechrome&logoColor=white&style=for-the-badge" alt="Portafolio" />
   
   <a href="mailto:deleonguillermo87@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email" />
   </a>
 </p>
 
